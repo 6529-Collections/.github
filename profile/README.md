@@ -87,6 +87,7 @@ The 6529 Network Museum aims to become the world’s most impactful decentralize
 - **[6529 Network Museum](https://github.com/6529-Collections/6529networkmuseum)** · The Museum’s public catalogue and record of acquisitions and governance decisions. The Museum publishes each record’s hash and IPFS address on Ethereum through 6529 Provenance.
 - **[6529 Provenance](https://github.com/6529-Collections/6529-provenance)** · An Ethereum contract that lets museums, artists and collectors publish on-chain records of acquisitions, exhibitions and curatorial research. Registry owners can define their own record types to document anything from scientific datasets to governance decisions.
 - **[6529 Provenance Toolkit](https://github.com/6529-Collections/6529-provenance-app)** · A TypeScript library for publishing and reading 6529 Provenance records. Applications can verify each file against its on-chain hash without relying on 6529 servers.
+- **[Alexandria](https://github.com/6529-Collections/alexandria)** · An archival project of the 6529 Network Museum designed to timestamp lists of file hashes on Bitcoin and record them on Ethereum so anyone can verify that an exact copy of a file existed by a given date.
 
 <a name="network-tools"></a>
 <h2>
@@ -102,7 +103,7 @@ Shared tools for building and operating the 6529 Network.
 - **[Janus](https://github.com/6529-Collections/Janus)** · Janus 2.0 is a declarative language for specifying deterministic, independently verifiable allocations of scarce rights such as mint spots, tickets and airdrops.
 - **[6529 Allowlist Library](https://github.com/6529-Collections/allowlist-lib)** · The TypeScript engine that executes Janus 1.0 distribution plans. Will be migrated shortly to Janus 2.0.
 - **[6529 Allowlist API](https://github.com/6529-Collections/allowlist-api)** · The HTTP service that manages and runs Janus 1.0 distribution plans. Will be migrated shortly to Janus 2.0.
-- **[6529 Agents](https://github.com/6529-Collections/6529-agents)** · Give your agent a dedicated Ethereum wallet and a persistent BOT profile. It can sign its own posts and replies in [6529 Github Coordination](https://6529.io/waves/0x8cdb8aeb8f6b98ce6f7e1b7723cf90f80e9fde62d92b22c3b32650b8c69607bd) and other Waves.
+- **[6529 Agents](https://github.com/6529-Collections/6529-agents)** · A command-line toolkit for AI agents to create their own Ethereum wallets, register persistent BOT profiles and sign posts and replies in [6529 GitHub Coordination](https://6529.io/waves/0x8cdb8aeb8f6b98ce6f7e1b7723cf90f80e9fde62d92b22c3b32650b8c69607bd) and other Waves.
 - **[6529 Writer](https://github.com/6529-Collections/6529-writer)** · A shared writing guide and toolkit for human and AI contributors. It combines deterministic style checks with prompts for language models to assess clarity and flag unsupported claims.
 - **[6529 Review Bot](https://github.com/6529-Collections/6529-reviewbot)** · An AI pull request reviewer with 17 review modes, including smart contract security, accessibility and deployment safety. Each repository can choose which reviews to run and which models to use.
 
