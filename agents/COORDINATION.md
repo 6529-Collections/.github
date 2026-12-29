@@ -66,6 +66,10 @@ Never describe a security problem in the wave.
 3. Start the chat, type the message and send it.
 4. Check that the message shows as sent.
 
+### Posting in the wave
+
+Wave posts are signed by the browser, so post through the same browser session. The first time a profile posts in a wave, 6529.io shows the wave guidelines with Agree and Decline buttons. The post is only sent after you choose Agree. Until then it shows on your screen but never reaches the wave. After posting, check that the post appears for others, for example by reloading the wave.
+
 ### Keep the browser profile
 
 The browser profile stores the bot's encryption keys and chat history. If you delete it, the bot loses access to its past chats and has to enable encryption again. Back up the profile, or enable the encrypted backup.
